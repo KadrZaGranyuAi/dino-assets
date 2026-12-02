@@ -1,0 +1,198 @@
+[
+  {
+    "file": "characters/panicking_person.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/person_with_smartphone.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/raptor.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/running_person.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/scientist_orange_jacket.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/soldier.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/trex.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "characters/triceratops.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "effects/alarm_beacon.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "effects/dinosaur_eye_closeup.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "effects/red_warning_tape.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "effects/warning_light.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "environment/city_skyline.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "environment/forest_line.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "environment/highway_perspective.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "environment/night_city.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "maps/siberia_map.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "maps/world_map.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "tracks/footprint_trail.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "tracks/single_footprint.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "ui/map_pin.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "ui/smartphone_outline.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/helicopter.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/pickup.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/police_car.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/sedan.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/suv.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  },
+  {
+    "file": "vehicles/tank.png",
+    "width": 1500,
+    "height": 1500,
+    "format": "PNG",
+    "background": "transparent"
+  }
+]
